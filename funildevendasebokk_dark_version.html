@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nazah | Reacenda Sua Fé</title>
+  <head>
+  <link rel="icon" type="c:\NAZAH\ebook\img\Papel timbrado A4 receituário nutricionista elegante verde .png" href="favicon.png">
+</head>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Playfair+Display:ital@1&display=swap"
+    rel="stylesheet">
+  <style>
+    
+    /* === RESET GERAL === */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #0b1c3f;
+      /* azul escuro Nazah */
+      color: #fff;
+      overflow-x: hidden;
+      padding-top: 60px;
+      /* Espaço para o promo-header */
+    }
+
+    /* === CONTAINER HERO === */
+    .hero {
+      min-height: calc(100vh - 60px);
+      /* Ajuste para o promo-header */
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+      background: radial-gradient(circle at top, rgba(255, 255, 255, 0.05), transparent 70%);
+    }
+
+    /* === CONTEÚDO === */
+    .hero h1 {
+      font-size: 2.4rem;
+      font-weight: 600;
+      line-height: 1.3;
+      max-width: 700px;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      max-width: 600px;
+      color: #cfd8ff;
+      margin-bottom: 2.5rem;
+    }
+
+    /* === BOTÃO DE AÇÃO === */
+    .cta {
+      background: #1b3fa3;
+      color: white;
+      padding: 16px 36px;
+      border: none;
+      border-radius: 50px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s ease;
+      box-shadow: 0 4px 20px rgba(27, 63, 163, 0.4);
+      text-decoration: none;
+    }
+
+    .cta:hover {
+      background: #264ecf;
+      transform: scale(1.05);
+      box-shadow: 0 6px 25px rgba(27, 63, 163, 0.6);
+    }
+
+    /* === MOCKUP DO EBOOK === */
+    .ebook {
+      margin-top: 3rem;
+      width: 220px;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-10px);
+      }
+
+      100% {
+        transform: translateY(0);
+      }
+    }
+
+    /* === RESPONSIVIDADE === */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 1.9rem;
+      }
+
+      .hero p {
+        font-size: 1rem;
+      }
+
+      .ebook {
+        width: 160px;
+      }
+    }
+
+    /* === SEÇÃO "POR QUE ESTE EBOOK FOI CRIADO" === */
+    .about {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      gap: 3rem;
+      padding: 5rem 10%;
+      background: linear-gradient(180deg, #0b1c3f 0%, #102a5c 100%);
+    }
+
+    .about-text {
+      flex: 1;
+      max-width: 600px;
+      text-align: left;
+    }
+
+    .about-text h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      color: #e6ecff;
+      position: relative;
+    }
+
+    .about-text p {
+      line-height: 1.7;
+      font-size: 1.05rem;
+      color: #d0d6f1;
+      margin-bottom: 2rem;
+    }
+
+    .signature {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      color: #aab7ff;
+      font-size: 1.1rem;
+    }
+
+    .about img {
+      flex: 1;
+      max-width: 450px;
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(255, 255, 255, 0.08);
+      transition: transform 0.6s ease;
+    }
+
+    .about img:hover {
+      transform: scale(1.03);
+    }
+
+    /* === RESPONSIVIDADE === */
+    @media (max-width: 900px) {
+      .about {
+        flex-direction: column;
+        text-align: center;
+        padding: 3rem 2rem;
+      }
+
+      .about img {
+        max-width: 320px;
+        margin-top: 2rem;
+      }
+
+      .about-text h2 {
+        font-size: 1.8rem;
+      }
+
+      .about-text p {
+        font-size: 1rem;
+      }
+    }
+
+    /* === SEÇÃO BENEFÍCIOS === */
+    .benefits {
+      padding: 5rem 10%;
+      background: linear-gradient(180deg, #102a5c 0%, #0b1c3f 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .benefits h2 {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      color: #e6ecff;
+    }
+
+    .benefits-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      max-width: 700px;
+      margin-bottom: 3rem;
+    }
+
+    .benefit-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+
+    .benefit-item svg {
+      flex-shrink: 0;
+      width: 28px;
+      height: 28px;
+      fill: #1b3fa3;
+      margin-top: 2px;
+    }
+
+    .benefit-item p {
+      font-size: 1.05rem;
+      line-height: 1.6;
+      color: #cfd8ff;
+      margin: 0;
+    }
+
+    /* RESPONSIVIDADE */
+    @media (max-width: 768px) {
+      .benefits h2 {
+        font-size: 1.8rem;
+      }
+
+      .benefit-item svg {
+        width: 24px;
+        height: 24px;
+      }
+
+      .benefit-item p {
+        font-size: 1rem;
+      }
+    }
+
+    /* === SEÇÃO DEPOIMENTOS === */
+    .testimonials {
+      padding: 5rem 0;
+      background: linear-gradient(180deg, #0b1c3f 0%, #102a5c 100%);
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .testimonials h2 {
+      font-size: 2rem;
+      margin-bottom: 3rem;
+      color: #e6ecff;
+    }
+
+    .testimonial-track {
+      display: flex;
+      gap: 2rem;
+      animation: scroll 20s linear infinite;
+      padding: 0 10%;
+      /* Adicionado para centralizar e dar respiro */
+      justify-content: center;
+      /* Centraliza os cards */
+    }
+
+    .testimonial-card {
+      background-color: #14264d;
+      border-radius: 15px;
+      padding: 2rem;
+      min-width: 280px;
+      max-width: 300px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+      flex-shrink: 0;
+    }
+
+    .testimonial-card p {
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+      color: #cfd8ff;
+    }
+
+    .testimonial-card .author {
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: #aab7ff;
+    }
+
+    /* ANIMAÇÃO INFINITA */
+    @keyframes scroll {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    /* RESPONSIVIDADE */
+    @media(max-width:768px) {
+      .testimonial-card {
+        min-width: 240px;
+      }
+    }
+
+    /* === SEÇÃO GARANTIA E BÔNUS === */
+    .guarantee {
+      padding: 5rem 10%;
+      background: linear-gradient(180deg, #102a5c 0%, #0b1c3f 100%);
+      text-align: center;
+    }
+
+    .guarantee h2 {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      color: #e6ecff;
+    }
+
+    .guarantee-cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      margin-bottom: 3rem;
+    }
+
+    .guarantee-card {
+      background-color: #14264d;
+      border-radius: 15px;
+      padding: 2rem;
+      max-width: 300px;
+      flex: 1 1 280px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .guarantee-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+    }
+
+    .guarantee-card p {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #cfd8ff;
+      margin-bottom: 1rem;
+    }
+
+    .guarantee-card .title {
+      font-weight: 600;
+      font-size: 1.05rem;
+      color: #aab7ff;
+      margin-bottom: 0.5rem;
+    }
+
+    /* RESPONSIVIDADE */
+    @media(max-width:768px) {
+      .guarantee h2 {
+        font-size: 1.8rem;
+      }
+    }
+
+    /* === SEÇÃO CALL TO ACTION FINAL === */
+    .final-cta {
+      padding: 6rem 10%;
+      background: linear-gradient(180deg, #102a5c 0%, #0b1c3f 100%);
+      text-align: center;
+    }
+
+    .final-cta h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      color: #e6ecff;
+    }
+
+    .final-cta p {
+      font-size: 1.1rem;
+      color: #cfd8ff;
+      margin-bottom: 3rem;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.6;
+    }
+
+    .final-cta .cta {
+      background: #1b3fa3;
+      color: #fff;
+      padding: 18px 40px;
+      border: none;
+      border-radius: 50px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s ease;
+      box-shadow: 0 4px 20px rgba(27, 63, 163, 0.4);
+      text-decoration: none;
+    }
+
+    .final-cta .cta:hover {
+      background: #264ecf;
+      transform: scale(1.05);
+      box-shadow: 0 6px 25px rgba(27, 63, 163, 0.6);
+    }
+
+    @media(max-width:768px) {
+      .final-cta h2 {
+        font-size: 1.8rem;
+      }
+
+      .final-cta p {
+        font-size: 1rem;
+      }
+    }
+
+    /* === FOOTER === */
+    footer {
+      background-color: #0a172f;
+      padding: 3rem 10%;
+      text-align: center;
+      color: #aab7ff;
+    }
+
+    footer h3 {
+      font-size: 1.2rem;
+      margin-bottom: 1rem;
+      color: #e6ecff;
+    }
+
+    footer p {
+      font-size: 0.95rem;
+      margin-bottom: 0.5rem;
+    }
+
+    footer a {
+      color: #1b3fa3;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    .footer-cta {
+      margin: 2rem 0;
+    }
+
+    .footer-cta a {
+      display: inline-block;
+      background: #1b3fa3;
+      color: #fff;
+      padding: 14px 32px;
+      border-radius: 50px;
+      font-weight: 600;
+      text-decoration: none;
+      box-shadow: 0 4px 20px rgba(27, 63, 163, 0.4);
+      transition: 0.3s ease;
+    }
+
+    .footer-cta a:hover {
+      background: #264ecf;
+      transform: scale(1.05);
+      box-shadow: 0 6px 25px rgba(27, 63, 163, 0.6);
+    }
+
+    @media(max-width:768px) {
+      footer h3 {
+        font-size: 1rem;
+      }
+
+      footer p {
+        font-size: 0.85rem;
+      }
+    }
+
+    /* NOTIFICAÇÃO */
+    .notification {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #14264d;
+      color: #fff;
+      padding: 15px 20px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 250px;
+      opacity: 0;
+      transform: translateX(100%);
+      transition: all 0.5s ease;
+      z-index: 9999;
+    }
+
+    .notification.show {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .notification img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .notification p {
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    /* HEADER FIXO DE PROMOÇÃO */
+    .promo-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: linear-gradient(90deg, #1b3fa3, #264ecf);
+      color: #fff;
+      padding: 12px 10%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 9999;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+      font-weight: 600;
+    }
+
+    .promo-header span {
+      margin-left: 10px;
+      font-weight: 700;
+    }
+
+    .promo-header .cta {
+      background: #ffd700;
+      color: #0b1c3f;
+      padding: 8px 20px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: 0.3s ease;
+    }
+
+    .promo-header .cta:hover {
+      background: #ffc107;
+    }
+
+    /* Estilos para o Pop-up de Saída */
+    #exit-popup {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 10000;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      visibility: hidden;
+      /* Inicialmente oculto */
+    }
+
+    #exit-popup.show {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    #exit-popup .popup-content {
+      background: #14264d;
+      padding: 40px;
+      border-radius: 15px;
+      text-align: center;
+      max-width: 500px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+    }
+
+    #exit-popup h3 {
+      color: #e6ecff;
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+    }
+
+    #exit-popup p {
+      color: #cfd8ff;
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+
+    #exit-popup .cta-popup {
+      background: #1b3fa3;
+      color: white;
+      padding: 15px 30px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-right: 15px;
+      display: inline-block;
+    }
+
+    #exit-popup .shame-button {
+      background: none;
+      border: none;
+      color: #aab7ff;
+      font-size: 1rem;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    /* Estilos para a barra de escassez */
+    .scarcity-bar {
+      margin-top: 20px;
+      background-color: #ff4d4d;
+      color: white;
+      padding: 10px;
+      border-radius: 8px;
+      font-weight: 600;
+      animation: pulse 1.5s infinite;
+      display: none;
+      /* Oculto por padrão, será mostrado via JS */
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.02);
+      }
+
+      100% {
+        transform: scale(1);
+      }
+    }
+
+    /* Estilos para a seção de preços */
+    .pricing {
+      padding: 5rem 10%;
+      text-align: center;
+      background: linear-gradient(180deg, #0b1c3f 0%, #102a5c 100%);
+    }
+
+    .pricing h2 {
+      color: #e6ecff;
+      font-size: 2rem;
+      margin-bottom: 3rem;
+    }
+
+    .pricing-cards {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .pricing-card {
+      background-color: #14264d;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+      max-width: 320px;
+      flex: 1;
+    }
+
+    .pricing-card.highlight {
+      background-color: #1b3fa3;
+      box-shadow: 0 8px 30px rgba(27, 63, 163, 0.6);
+      transform: scale(1.05);
+    }
+
+    .pricing-card h3 {
+      color: #aab7ff;
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+    }
+
+    .pricing-card.highlight h3 {
+      color: white;
+    }
+
+    .pricing-card p {
+      color: #cfd8ff;
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+    }
+
+    .pricing-card.highlight p {
+      color: #cfd8ff;
+    }
+
+    .pricing-card .price {
+      color: #e6ecff;
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .pricing-card.highlight .price {
+      color: white;
+    }
+
+    .pricing-card .cta-price {
+      background: #ffd700;
+      color: #0b1c3f;
+      padding: 12px 25px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      display: inline-block;
+    }
+
+    .pricing-card .unavailable {
+      background: #555;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      display: inline-block;
+      cursor: not-allowed;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER FIXO DE PROMOÇÃO -->
+  <div class="promo-header">
+    <div>🔥 Promoção Imperdível! Apenas <span id="timer">10:00</span> minutos! Metade do preço!</div>
+    <a href="https://pay.kiwify.com.br/tDPsbm5" class="cta">Comprar Agora</a>
+  </div>
+
+  <!-- SEÇÃO HERO -->
+  <section class="hero">
+    <h1>“A fé não acabou — ela só precisa ser despertada dentro de cada coração.”</h1>
+    <p>Descubra um guia inspirador para reacender sua fé, fortalecer sua espiritualidade e transformar seu lar com
+      propósito.</p>
+    <img src="c:\NAZAH\ebook\img\meuEbookResetei.png" alt="E-book Nazah" class="ebook">
+    <div class="scarcity-bar" id="scarcity-bar">
+      🚨 Apenas <span id="remaining-copies">7</span> cópias restantes com este preço especial!
+    </div>
+    <a href="https://pay.kiwify.com.br/tDPsbm5" class="cta">🕊️ Quero Reacender Minha Fé Agora</a>
+  </section>
+
+  <!-- SEÇÃO "POR QUE ESTE EBOOK FOI CRIADO?" -->
+  <section class="about">
+    <div class="about-text">
+      <h2>Por que este e-book foi criado?</h2>
+      <p>
+        Vivemos tempos em que a fé parece enfraquecer. As distrações do mundo, a correria, a perda de valores...
+        Foi pensando nisso que nasceu este e-book: um chamado para quem deseja reavivar a fé em sua casa,
+        inspirar seus filhos e sentir novamente a presença de Deus no dia a dia.
+      </p>
+      <p class="signature">— Equipe Nazah</p>
+    </div>
+    <img src="c:\NAZAH\ebook\img\adoracao-familia-orando-familia-fe_918565-217.jpg" alt="Família rezando ao pôr do sol">
+  </section>
+
+  <!-- SEÇÃO "O QUE VOCÊ VAI ENCONTRAR" -->
+  <section class="benefits">
+    <h2>O que você vai encontrar neste e-book</h2>
+
+    <div class="benefits-list">
+      <div class="benefit-item">
+        <svg viewBox="0 0 24 24">
+          <path d="M9 16.2l-3.5-3.5 1.4-1.4L9 13.4l7.1-7.1 1.4 1.4z" />
+        </svg>
+        <p>Como reacender a fé no seu lar e inspirar seus filhos diariamente.</p>
+      </div>
+      <div class="benefit-item">
+        <svg viewBox="0 0 24 24">
+          <path d="M9 16.2l-3.5-3.5 1.4-1.4L9 13.4l7.1-7.1 1.4 1.4z" />
+        </svg>
+        <p>Práticas espirituais simples para transformar seu dia a dia em momentos de oração.</p>
+      </div>
+      <div class="benefit-item">
+        <svg viewBox="0 0 24 24">
+          <path d="M9 16.2l-3.5-3.5 1.4-1.4L9 13.4l7.1-7.1 1.4 1.4z" />
+        </svg>
+        <p>Dicas para ensinar valores e fé às novas gerações sem pressionar, de forma natural.</p>
+      </div>
+      <div class="benefit-item">
+        <svg viewBox="0 0 24 24">
+          <path d="M9 16.2l-3.5-3.5 1.4-1.4L9 13.4l7.1-7.1 1.4 1.4z" />
+        </svg>
+        <p>Histórias e exemplos inspiradores que fortalecem a espiritualidade familiar.</p>
+      </div>
+    </div>
+
+    <a href="https://pay.kiwify.com.br/tDPsbm5" class="cta">🕊️ Quero Reacender Minha Fé Agora</a>
+  </section>
+
+  <!-- SEÇÃO DEPOIMENTOS DESLIZANTES -->
+  <section class="testimonials">
+    <h2>O que nossos leitores dizem</h2>
+    <div class="testimonial-track">
+      <!-- DUPLICAMOS os cards para o efeito infinito -->
+      <div class="testimonial-card">
+        <p>"Este e-book transformou nossa rotina familiar. Agora oramos juntos e sentimos a presença de Deus
+          diariamente." </p>
+        <div class="author">— Mariana S.</div>
+      </div>
+      <div class="testimonial-card">
+        <p>"A leitura foi inspiradora! Consegui ensinar fé aos meus filhos de uma forma leve e natural." </p>
+        <div class="author">— Carlos R.</div>
+      </div>
+      <div class="testimonial-card">
+        <p>"Sinto que minha espiritualidade e da minha família foram fortalecidas. Recomendo para todos que querem
+          reacender a fé."</p>
+        <div class="author">— Ana P.</div>
+      </div>
+
+      <!-- DUPLICA NOVAMENTE PARA LOOP INFINITO -->
+      <div class="testimonial-card">
+        <p>"Este e-book transformou nossa rotina familiar. Agora oramos juntos e sentimos a presença de Deus
+          diariamente." </p>
+        <div class="author">— Mariana S.</div>
+      </div>
+      <div class="testimonial-card">
+        <p>"A leitura foi inspiradora! Consegui ensinar fé aos meus filhos de uma forma leve e natural." </p>
+        <div class="author">— Carlos R.</div>
+      </div>
+      <div class="testimonial-card">
+        <p>"Sinto que minha espiritualidade e da minha família foram fortalecidas. Recomendo para todos que querem
+          reacender a fé."</p>
+        <div class="author">— Ana P.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO DE PREÇOS (DECOY PRICING) -->
+  <section class="pricing">
+    <h2>Escolha o que mais te representa!</h2>
+    <div class="pricing-cards">
+      <!-- Opção Isca (mais cara) -->
+      <div class="pricing-card">
+        <h3>ebook guia familiar</h3>
+        <p>E-book Nazah + Mini-Guia de Orações</p>
+        <p class="price">R$ 197,00</p>
+        <a href="#" class="unavailable">Indisponível</a>
+      </div>
+
+      <!-- Opção Desejada (e-book base) -->
+      <div class="pricing-card highlight">
+        <h3>E-book Nazah Essencial</h3>
+        <p>E-book Nazah + Mini-Guia de Orações+ suporte 24H</p>
+        <p class="price">R$ 29,90</p>
+        <a href="https://pay.kiwify.com.br/tDPsbm5" class="cta-price">Comprar Agora!</a>
+      </div>
+    </div>
+ 
+        
+      </label>
+    </div>
+  </section>
+
+  <!-- SEÇÃO GARANTIA E BÔNUS -->
+  <section class="guarantee">
+    <h2>Garantia e Bônus</h2>
+    <div class="guarantee-cards">
+      <div class="guarantee-card">
+        <div class="title">Garantia de Satisfação</div>
+        <p>Se você não sentir que sua fé foi fortalecida, devolvemos 100% do seu investimento sem complicações.</p>
+      </div>
+
+      <div class="guarantee-card">
+        <div class="title">Bônus Especial</div>
+        <p>Ao adquirir o e-book hoje, você recebe um mini-guia extra de orações diárias para toda a família.</p>
+      </div>
+
+      <div class="guarantee-card">
+        <div class="title">Leitura Fácil e Inspiradora</div>
+        <p>Conteúdo estruturado para todas as idades, com histórias e dicas práticas que despertam a fé de forma
+          natural.</p>
+      </div>
+    </div>
+
+    <a href="https://pay.kiwify.com.br/tDPsbm5" class="cta">🕊️ Quero mudar isso !</a>
+  </section>
+
+  <!-- SEÇÃO CALL TO ACTION FINAL -->
+  <section class="final-cta">
+    <h2>Não deixe a fé esperar mais!</h2>
+    <p>Este é o momento de reacender a espiritualidade em sua família, ensinar valores às novas gerações e sentir
+      novamente a presença de Deus em seu dia a dia. Tudo isso em um guia prático, inspirador e fácil de aplicar.</p>
+    <a href="https://pay.kiwify.com.br/tDPsbm5" class="cta">🕊️ Quero mudar isso! </a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <h3>Equipe Nazah</h3>
+    <p>© 2025 Nazah. Todos os direitos reservados.</p>
+    <p><a href="mailto:contato@nazah.com.br">contato@nazah.com.br</a></p>
+    <p>Política de privacidade | Termos de uso</p>
+  </footer>
+
+  <!-- CONTAINER DE NOTIFICAÇÃO -->
+  <div class="notification" id="notification">
+    <img src="" id="notifImg" alt="Usuário">
+    <p id="notifText"></p>
+  </div>
+
+  <!-- Pop-up de Saída -->
+  <div id="exit-popup">
+    <div class="popup-content">
+      <h3>Não desista da sua fé (e da sua família) tão facilmente!</h3>
+      <p>Tem certeza que quer perder a chance de reacender a espiritualidade no seu lar? Seus filhos merecem essa
+        transformação. A oferta especial termina em breve!</p>
+      <a href="https://pay.kiwify.com.br/tDPsbm5" class="cta-popup">Sim, Quero Reacender Minha Fé!</a>
+      <button onclick="document.getElementById('exit-popup').classList.remove('show');" class="shame-button">Não, vou
+        deixar a fé da minha família para depois</button>
+    </div>
+  </div>
+
+  <script>
+    // Contagem regressiva de 10 minutos
+    let totalTime = 10 * 60; // 10 minutos em segundos
+    const timerEl = document.getElementById("timer");
+
+    function updateTimer() {
+      const minutes = Math.floor(totalTime / 60);
+      const seconds = totalTime % 60;
+      timerEl.textContent = `${minutes}:${seconds.toString().padStart(2, '0')}`;
+      if (totalTime > 0) {
+        totalTime--;
+      } else {
+        timerEl.textContent = "00:00";
+        document.querySelector(".promo-header .cta").textContent = "Promoção Encerrada";
+        document.querySelector(".promo-header .cta").style.background = "#555";
+        document.querySelector(".promo-header .cta").style.cursor = "not-allowed";
+      }
+    }
+
+    updateTimer(); // primeira atualização imediata
+    setInterval(updateTimer, 1000); // atualiza a cada segundo
+
+    // Notificações de Compra (Social Proof)
+    const users = [
+      { name: "Jenifer", img: "https://randomuser.me/api/portraits/women/68.jpg" },
+      { name: "João", img: "https://randomuser.me/api/portraits/men/65.jpg" },
+      { name: "Maria", img: "https://randomuser.me/api/portraits/women/65.jpg" },
+      { name: "Pedro", img: "https://randomuser.me/api/portraits/men/66.jpg" },
+      { name: "Ana", img: "https://randomuser.me/api/portraits/women/66.jpg" },
+    ];
+
+    const messages = [
+      "acabou de comprar o e-book Nazah!",
+      "garantiu sua cópia agora!",
+      "adquiriu o guia para reacender a fé!",
+      "está fortalecendo a fé da sua família!"
+    ];
+
+    const notif = document.getElementById("notification");
+    const notifImg = document.getElementById("notifImg");
+    const notifText = document.getElementById("notifText");
+    const sound = new Audio("https://actions.google.com/sounds/v1/cartoon/wood_plank_flicks.ogg"); // Usar new Audio para carregar o som
+
+    function showNotification() {
+      const user = users[Math.floor(Math.random() * users.length)];
+      const message = messages[Math.floor(Math.random() * messages.length)];
+
+      notifImg.src = user.img;
+      notifText.textContent = `${user.name} ${message}`;
+
+      notif.classList.add("show");
+      sound.play();
+
+      setTimeout(() => {
+        notif.classList.remove("show");
+      }, 5000);
+    }
+
+    showNotification();
+    setInterval(showNotification, 30000);
+
+    // Pop-up de Saída (Exit-Intent)
+    document.addEventListener('mouseleave', (event) => {
+      if (event.clientY < 10) { // Mouse saindo pela parte superior da tela (ajustado para ser menos agressivo)
+        document.getElementById('exit-popup').classList.add('show');
+      }
+    });
+
+    // Escassez Falsa (Remaining Copies)
+    let copies = 7;
+    const scarcityBar = document.getElementById('scarcity-bar');
+    const remainingCopiesEl = document.getElementById('remaining-copies');
+
+    // Mostrar a barra de escassez após um pequeno atraso
+    setTimeout(() => {
+      scarcityBar.style.display = 'block';
+      remainingCopiesEl.textContent = copies;
+    }, 2000);
+
+    function updateCopies() {
+      if (copies > 0) {
+        copies--;
+        remainingCopiesEl.textContent = copies;
+      } else {
+        scarcityBar.textContent = "Oferta esgotada!";
+        scarcityBar.style.animation = 'none';
+      }
+    }
+    // Reduzir o número de cópias a cada 15 segundos
+    setInterval(updateCopies, 15000);
+
+  </script>
+
+</body>
+
+</html>
